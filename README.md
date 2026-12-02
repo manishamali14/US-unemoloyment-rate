@@ -103,4 +103,4 @@ Download `result.json` from the Kaggle link above, install pandas, matplotlib an
 
 **Manisha Mali**
 
-[LinkedIn](https://www.linkedin.com/in/manisha-mali-970b44129/)
+LinkedIn: https://www.linkedin.com/in/manisha-mali-970b44129/
