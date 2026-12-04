@@ -17,7 +17,7 @@ The project covers the full process from loading a messy nested JSON file, clean
 
 ## Dataset
 
-The data is a nested JSON file (`result.json`) organised by year, month, state and county. It is too large to upload here, so it is available on Kaggle: [US Unemployment Rate Analysis dataset](https://www.kaggle.com/datasets/manishamali/us-unployment-rate-analysis).
+The data is a nested JSON file (`result.json`) organised by year, month, state and county. It is too large to upload here, so it can be downloaded from Kaggle: [US Unemployment Rate Data](https://www.kaggle.com/jayrav13/unemployment-by-county-us).
 
 After flattening the file I ended up with:
 
